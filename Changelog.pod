@@ -154,7 +154,6 @@
     <div class="hero">
       <div class="hero-left">
         <div>
-          <div class="hero-title">⚡ Zap — Change Log</div>
           <div class="hero-sub">Smart YouTube Cleaner & Video Blocker — track features, fixes, and releases.</div>
         </div>
       </div>
