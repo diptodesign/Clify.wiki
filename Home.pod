@@ -527,27 +527,40 @@
         <section id="troubleshooting" class="section">
             <h2><i class="fas fa-tools"></i> Troubleshooting</h2>
             
-            <h3><i class="fas fa-exclamation-triangle"></i> Common Issues & Solutions</h3>
-            
-            <div class="faq-item">
-                <div class="faq-question"><i class="fas fa-times-circle"></i> Zap Button Not Appearing</div>
-                <p><strong>Solution:</strong> Refresh the YouTube page, ensure you're on www.youtube.com, check if the extension is enabled in chrome://extensions/, try disabling other YouTube-related extensions.</p>
-            </div>
-            
-            <div class="faq-item">
-                <div class="faq-question"><i class="fas fa-times-circle"></i> Videos Not Being Blocked</div>
-                <p><strong>Solution:</strong> Clear browser cache and reload YouTube, check storage limits, verify extension permissions.</p>
-            </div>
-            
-            <div class="faq-item">
-                <div class="faq-question"><i class="fas fa-times-circle"></i> Dashboard Not Loading</div>
-                <p><strong>Solution:</strong> Ensure you're using a supported browser, check internet connection for analytics features, try reinstalling the extension.</p>
-            </div>
+            <section class="card">
+  <h1 class="section-title">Frequently Asked Questions</h1>
+  <p class="section-subtitle small">Quick answers to common issues you may face using Zap.</p>
 
-            <div class="alert warning">
-                <strong>Performance Tips:</strong> Regularly review your blocked list, use specific keywords, export data periodically for backup.
-            </div>
-        </section>
+  <div class="faq-list">
+
+    <div class="faq-item">
+      <div class="faq-question"><i class="fas fa-times-circle"></i> Why Zap not showing stats?</div>
+      <p><strong>Solution:</strong> Make sure <code>youtube.com</code> is open in a browser tab — Zap reads data directly from active YouTube pages. If no YouTube tab is open, stats will show as 0.</p>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question"><i class="fas fa-ban"></i> Blocked videos still showing?</div>
+      <p><strong>Solution:</strong> Reload YouTube. If the issue continues, clear your blocked list storage or reapply your filters. Conflicts with other extensions (like AdBlock) can prevent Zap from hiding elements.</p>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question"><i class="fas fa-key"></i> Keywords not blocking?</div>
+      <p><strong>Solution:</strong> Ensure keywords are saved. Zap matches titles exactly (case-insensitive). Try a specific word or phrase and refresh the YouTube page.</p>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question"><i class="fas fa-database"></i> How can I clear or export blocked videos?</div>
+      <p><strong>Solution:</strong> Go to the <strong>Blocked Videos</strong> tab → click <em>Export</em> to download or <em>Clear All</em> to reset storage.</p>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question"><i class="fas fa-envelope"></i> How can I contact support?</div>
+      <p><strong>Solution:</strong> Use the <strong>Contact</strong> tab inside the extension or reach out on our official support page.</p>
+    </div>
+
+  </div>
+</section>
+
 
         <!-- FAQ Section -->
         <section id="faq" class="section">
@@ -572,7 +585,9 @@
                 <div class="faq-question"><i class="fas fa-question"></i> Can I recover accidentally blocked videos?</div>
                 <p><strong>Answer:</strong> Yes! Use the dashboard to search for and unblock any video.</p>
             </div>
-            
+             <div class="faq-item">
+                <div class="faq-question"><i class="fas fa-question"></i> Why Zap Not Working or Sh?</div>
+                <p><strong>Answer:</strong> Make sure you open.</p>
             <div class="faq-item">
                 <div class="faq-question"><i class="fas fa-question"></i> Does Zap work on YouTube Mobile?</div>
                 <p><strong>Answer:</strong> Currently, Zap only works on desktop browsers with extension support.</p>
