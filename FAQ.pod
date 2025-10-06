@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zap — Troubleshooting</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <style>
+    .content { padding:28px; max-width:1000px; margin:0 auto; }
+    .card { background:var(--bg-surface); border:1px solid var(--border-primary); padding:18px; border-radius:12px; }
+    .step { padding:12px; border-radius:8px; margin-bottom:12px; background:transparent; border:1px solid var(--border-secondary); }
+    .code { display:block; background:rgba(0,0,0,0.06); padding:10px; border-radius:6px; font-family:monospace; font-size:13px; margin-top:8px; }
+    .btn { margin-top:10px; }
+  </style>
+</head>
+<body class="light-theme">
+  <div class="container content">
+    <header class="header">
+      <div class="header-left">
+        <a class="logo" href="#"><div class="logo-icon">Z</div><div class="logo-text">Zap — Troubleshooting</div></a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h1 class="section-title">Troubleshooting — common issues & fixes</h1>
+      <p class="section-subtitle small">Step-by-step fixes for the most frequent problems users encounter.</p>
+
+      <div style="margin-top:18px;">
+        <div class="step">
+          <strong>Issue:</strong> Zap button not showing on YouTube pages.<br>
+          <strong>Fix:</strong>
+          <ol>
+            <li>Open your extensions page (chrome://extensions) and ensure Zap is enabled.</li>
+            <li>Check that the content script has permission for youtube.com in the manifest.</li>
+            <li>Reload YouTube pages or click the extension options "Refresh" button.</li>
+            <li>If still not visible, open DevTools on a YouTube tab and check console for errors from "Zap".</li>
+          </ol>
+        </div>
+
+        <div class="step">
+          <strong>Issue:</strong> Blocked videos reappear or YouTube reloads frequently.<br>
+          <strong>Fix:</strong>
+          <ol>
+            <li>Ensure you have the latest extension build installed.</li>
+            <li>Check storage capacity (shown in Blocked Videos tab). If full, clear older entries.</li>
+            <li>Disable any other extensions that alter YouTube DOM (adblockers, script managers) to test conflicts.</li>
+          </ol>
+        </div>
+
+        <div class="step">
+          <strong>Issue:</strong> Keywords not blocking properly.<br>
+          <strong>Fix:</strong>
+          <ol>
+            <li>Confirm keywords are saved (click "Save Keywords").</li>
+            <li>Use exact phrases or multiple variations; keywords are matched against titles only.</li>
+            <li>Test by adding a very specific phrase like <code class="code">"clickbait phrase example"</code>.</li>
+          </ol>
+        </div>
+
+        <div class="step">
+          <strong>Issue:</strong> Contact form not sending (offline error).<br>
+          <strong>Fix:</strong>
+          <ol>
+            <li>The extension tries to send via Telegram; if network is blocked it stores locally. Reconnect and click "Send Test Notification" in Settings.</li>
+            <li>Open the extension console to view the stored message payload (search for "contactSubmissions").</li>
+          </ol>
+        </div>
+
+        <div class="step">
+          <strong>Advanced: Check the background script logs</strong><br>
+          <small class="small">Open chrome://extensions → Details for Zap → Service Worker (or background page) and view console.</small>
+          <pre class="code">console.log('Zap v5.3.0: ...')</pre>
+        </div>
+
+        <div class="step">
+          <strong>If none of the above works</strong>
+          <ol>
+            <li>Export your blocked list (for backup) from the Blocked Videos tab.</li>
+            <li>Remove and re-install the extension.</li>
+            <li>Open an issue with logs and steps to reproduce (include console errors and a short screencap) via the Support tab or GitHub.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="dashboard.js"></script>
+</body>
+</html>
