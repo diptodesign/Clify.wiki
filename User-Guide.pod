@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zap — User Guide</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <style>
+    .content { padding:28px; max-width:1100px; margin:0 auto; }
+    .card { background:var(--bg-surface); border:1px solid var(--border-primary); padding:20px; border-radius:12px; }
+    .toc { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:16px; }
+    .section-block { margin-bottom:18px; }
+    .kbd { padding:6px 10px; border-radius:6px; background:rgba(255,255,255,0.03); font-family:monospace; font-size:13px; }
+    ul.clean { padding-left:18px; }
+  </style>
+</head>
+<body class="light-theme">
+  <div class="container content">
+    <header class="header">
+      <div class="header-left">
+      </div>
+    </header>
+
+    <section class="card">
+      <h1 class="section-title">Zap — Quick User Guide</h1>
+      <p class="section-subtitle small">Everything you need to install, configure, and use Zap to block unwanted YouTube content.</p>
+
+      <div id="install" class="section-block">
+        <h2>1. Install & Enable</h2>
+        <ol class="clean">
+          <li>Load the extension (for development) via <span class="kbd">chrome://extensions</span> → "Load unpacked" and select the extension folder.</li>
+          <li>Allow permissions for <span class="kbd">https://www.youtube.com/*</span> when prompted.</li>
+          <li>Open YouTube and verify the Zap button appears on video thumbnails (top-left).</li>
+        </ol>
+      </div>
+
+      <div id="keywords" class="section-block">
+        <h2>2. Keywords — auto-blocking</h2>
+        <p>Use the Keyword Manager to automatically hide videos whose titles match your keywords or phrases.</p>
+        <ul class="clean">
+          <li>Open <strong>Keywords</strong> tab.</li>
+          <li>Enter one keyword per line (or comma-separated), then click <strong>Save Keywords</strong>.</li>
+          <li>Up to 1000 keywords supported. Matching is case-insensitive.</li>
+        </ul>
+        <p class="small">Tip: Start with short phrases and expand if needed. Use exact phrases to reduce false positives.</p>
+      </div>
+
+      <div id="blocked" class="section-block">
+        <h2>3. Blocked Videos — manage blocked list</h2>
+        <p>The Blocked Videos tab shows videos you manually or automatically blocked. Actions available:</p>
+        <ul class="clean">
+          <li><strong>Unblock</strong> — restore the video to YouTube feed.</li>
+          <li><strong>Export</strong> — download JSON backup.</li>
+          <li><strong>Clear All</strong> — remove all blocked entries.</li>
+        </ul>
+      </div>
+
+      <div id="language" class="section-block">
+        <h2>4. Language Filter</h2>
+        <p>Select languages you want Zap to hide automatically. This is useful for hiding content in languages you don't read.</p>
+      </div>
+
+      <div id="support" class="section-block">
+        <h2>5. Support & Feedback</h2>
+        <p>Use the Support tab to send bug reports, suggestions, or contact the team. The extension tries to deliver messages to a Telegram channel — if offline, messages are queued locally.</p>
+        <p class="small">When filing a bug, include:</p>
+        <ul class="clean">
+          <li>Browser version and OS</li>
+          <li>Steps to reproduce</li>
+          <li>Console errors (open Developer Tools → Console)</li>
+        </ul>
+      </div>
+
+      <div class="section-block">
+        <h2>6. Advanced & Developer Notes</h2>
+        <p class="small">Zap uses Chrome storage and content scripts to match titles and hide nodes. If YouTube changes structure, the selector rules might need an update — check the extension's content scripts and background logs for troubleshooting.</p>
+      </div>
+
+      <div class="section-block">
+        <h2>7. Quick reference</h2>
+        <ul class="clean">
+          <li>Refresh dashboard → <strong>Refresh</strong> button</li>
+          <li>Test Telegram notifications → <strong>Settings → Send Test Notification</strong></li>
+          <li>Recover from problems → Export blocked list, uninstall, reinstall, import if needed</li>
+        </ul>
+      </div>
+
+    </section>
+  </div>
+
+  <script>
+    // Enable anchor smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
+      });
+    });
+  </script>
+</body>
+</html>
