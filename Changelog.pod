@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zap — Change Log</title>
+
+  <!-- Your existing dashboard styles + optional icons -->
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root{
+      --max-width:1100px;
+    }
+
+    body {
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    .wrap {
+      max-width: var(--max-width);
+      margin: 28px auto;
+      padding: 20px;
+    }
+
+    .hero {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      margin-bottom:18px;
+      flex-wrap:wrap;
+    }
+
+    .hero-left {
+      display:flex;
+      gap:14px;
+      align-items:center;
+    }
+
+    .logo-icon {
+      width:48px;
+      height:48px;
+      border-radius:10px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:800;
+      font-size:20px;
+      color:var(--text-on-accent, #fff);
+      background:var(--accent-primary, #3b82f6);
+    }
+
+    .hero-title {
+      font-size:22px;
+      font-weight:800;
+      line-height:1;
+      color:var(--text-primary);
+    }
+
+    .hero-sub {
+      font-size:13px;
+      color:var(--text-muted);
+    }
+
+    .badges {
+      display:flex;
+      gap:8px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .version-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-secondary);
+      border-radius:12px;
+      padding:18px;
+      margin-bottom:14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .vhead {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-bottom:8px;
+    }
+
+    .vtitle {
+      font-weight:700;
+      font-size:16px;
+      color:var(--text-primary);
+    }
+
+    .vdate {
+      font-size:13px;
+      color:var(--text-muted);
+    }
+
+    .badge-pill {
+      display:inline-block;
+      padding:6px 10px;
+      border-radius:999px;
+      font-weight:700;
+      color:#fff;
+      background:var(--accent-primary);
+      font-size:12px;
+      margin-left:8px;
+    }
+
+    .section-label {
+      margin-top:10px;
+      font-weight:700;
+      font-size:14px;
+      color:var(--text-primary);
+      display:flex;
+      gap:8px;
+      align-items:center;
+    }
+
+    ul.features, ul.fixes {
+      margin:8px 0 0 18px;
+      color:var(--text-secondary);
+      line-height:1.5;
+    }
+
+    ul.features li, ul.fixes li { margin:6px 0; }
+
+    .meta {
+      margin-top:18px;
+      color:var(--text-secondary);
+      font-size:14px;
+    }
+
+    .repo-links a {
+      color:var(--accent-primary);
+      text-decoration:none;
+    }
+
+    /* small responsive tweak */
+    @media (max-width:560px){
+      .hero { align-items:flex-start; }
+      .hero-left { gap:10px; }
+      .hero-sub { margin-top:6px; }
+    }
+  </style>
+</head>
+<body class="light-theme">
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-left">
+        <div class="logo-icon">Z</div>
+        <div>
+          <div class="hero-title">⚡ Zap — Change Log</div>
+          <div class="hero-sub">Smart YouTube Cleaner & Video Blocker — track features, fixes, and releases.</div>
+        </div>
+      </div>
+
+      <div class="badges">
+        <!-- Replace YourUsername/repo with your actual repo to enable live badges -->
+        <img alt="version" src="https://img.shields.io/badge/version-v5.3.0-blue?style=for-the-badge">
+        <img alt="license" src="https://img.shields.io/github/license/diptodesign/zap?style=for-the-badge&color=green">
+        <img alt="stars" src="https://img.shields.io/github/stars/diptodesign/zap?style=for-the-badge&color=yellow">
+        <img alt="issues" src="https://img.shields.io/github/issues/diptodesign/zap?style=for-the-badge&color=orange">
+        <img alt="languages" src="https://img.shields.io/badge/languages-16-informational?style=for-the-badge&color=purple">
+      </div>
+    </div>
+
+    <!-- Latest -->
+    <article class="version-card" id="v5-3-0">
+      <div class="vhead">
+        <div class="vtitle">v5.3.0 <span class="badge-pill">Latest</span></div>
+        <div class="vdate">October 2025</div>
+      </div>
+
+      <div class="section-label"><i class="fas fa-sparkles"></i> Highlights</div>
+      <ul class="features">
+        <li>⚡ Improved Dashboard performance (Monster UI redesign)</li>
+        <li>🧩 Added <strong>Stats Limit</strong> (up to 50 MB local storage)</li>
+        <li>🧠 Added <strong>keyword copy</strong> button on Keywords tab</li>
+        <li>🌍 Refined 16-language support (Arabic → Portuguese)</li>
+        <li>🔒 Optimized background service for faster YouTube reload detection</li>
+      </ul>
+
+      <div class="section-label"><i class="fas fa-wrench"></i> Fixes</div>
+      <ul class="fixes">
+        <li>Fixed storage overflow crash above 30 MB</li>
+        <li>Fixed dashboard UI freeze with large block lists</li>
+        <li>Fixed blocked count not updating when clearing keywords</li>
+        <li>Fixed analytics graph not rendering in Firefox</li>
+        <li>Fixed Zap button alignment on thumbnails</li>
+      </ul>
+    </article>
+
+    <!-- v5.2.0 -->
+    <article class="version-card" id="v5-2-0">
+      <div class="vhead">
+        <div class="vtitle">v5.2.0</div>
+        <div class="vdate">September 2025</div>
+      </div>
+
+      <div class="section-label"><i class="fas fa-plus-circle"></i> Added</div>
+      <ul class="features">
+        <li>📊 Full Analytics Dashboard with 7-day trend graph</li>
+        <li>🎨 Monster UI theme (dark mode + smooth animations)</li>
+        <li>🌐 Language selector (16 languages)</li>
+      </ul>
+
+      <div class="section-label"><i class="fas fa-sync-alt"></i> Improved</div>
+      <ul class="features">
+        <li>3× faster YouTube DOM scanning</li>
+        <li>Better detection for Shorts & Mixes</li>
+      </ul>
+
+      <div class="section-label"><i class="fas fa-bug"></i> Fixed</div>
+      <ul class="fixes">
+        <li>Dashboard not loading after browser restart</li>
+        <li>Stats not updating after manual block/unblock</li>
+      </ul>
+    </article>
+
+    <!-- v5.1.0 -->
+    <article class="version-card" id="v5-1-0">
+      <div class="vhead">
+        <div class="vtitle">v5.1.0</div>
+        <div class="vdate">August 2025</div>
+      </div>
+
+      <div class="section-label"><i class="fas fa-box"></i> Features</div>
+      <ul class="features">
+        <li>📦 Blocked Videos tab with Export / Import (JSON)</li>
+        <li>🔑 Keyword Manager with Save & Auto-Block</li>
+        <li>📈 Dashboard stats (Today’s Zaps, Total, Trend)</li>
+        <li>🪄 Auto-reload detection for YouTube tabs</li>
+      </ul>
+
+      <div class="section-label"><i class="fas fa-wrench"></i> Fixes</div>
+      <ul class="fixes">
+        <li>Dashboard not showing on first install</li>
+        <li>Keywords not saving for some locales</li>
+      </ul>
+    </article>
+
+    <!-- v5.0.0 -->
+    <article class="version-card" id="v5-0-0">
+      <div class="vhead">
+        <div class="vtitle">v5.0.0</div>
+        <div class="vdate">July 2025</div>
+      </div>
+
+      <div class="section-label"><i class="fas fa-bell"></i> Major Update — The Monster UI Build</div>
+      <ul class="features">
+        <li>💥 Engine rewritten for new YouTube 2025 DOM</li>
+        <li>🧭 Navigation redesign: Dashboard / Analytics / Keywords / Blocked / License / About / Contact</li>
+        <li>🧱 Added Local + Sync storage dual mode</li>
+        <li>📘 Language selector dropdown</li>
+      </ul>
+    </article>
+
+    <!-- v4.x.x -->
+    <article class="version-card" id="v4-x">
+      <div class="vhead">
+        <div class="vtitle">v4.x.x</div>
+        <div class="vdate">2024</div>
+      </div>
+
+      <ul class="features">
+        <li>🎯 “No Clickbait Pack” (blocks common buzzwords)</li>
+        <li>🚫 “No Shorts Pack” (hides YouTube Shorts)</li>
+        <li>🧑‍🎓 “Study Mode Pack” (focuses on educational channels)</li>
+      </ul>
+    </article>
+
+    <!-- v3.x.x -->
+    <article class="version-card" id="v3-x">
+      <div class="vhead">
+        <div class="vtitle">v3.x.x</div>
+        <div class="vdate">2023</div>
+      </div>
+
+      <ul class="features">
+        <li>🧠 Introduced core blocking logic (title-based)</li>
+        <li>🪶 Added popup interface and manual blocking button</li>
+      </ul>
+    </article>
+
+    <!-- v2.x.x -->
+    <article class="version-card" id="v2-x">
+      <div class="vhead">
+        <div class="vtitle">v2.x.x</div>
+        <div class="vdate">2022</div>
+      </div>
+
+      <ul class="features">
+        <li>🧩 Basic dashboard stats view</li>
+        <li>🧰 Added language & reset options</li>
+        <li>💾 Implemented Chrome storage persistence</li>
+      </ul>
+    </article>
+
+    <!-- v1.0.0 -->
+    <article class="version-card" id="v1-0-0">
+      <div class="vhead">
+        <div class="vtitle">v1.0.0</div>
+        <div class="vdate">2021</div>
+      </div>
+
+      <ul class="features">
+        <li>🚀 Initial release (private beta)</li>
+        <li>🎬 Manual video blocking (click → hide)</li>
+        <li>🧡 Concept started as “No Clickbait” add-on</li>
+      </ul>
+    </article>
+
+    <div class="meta">
+      <div class="repo-links">
+        🔗 <strong>GitHub:</strong>
+        <a href="https://github.com/diptodesign/Zap/" target="_blank">https://github.com/diptodesign/Zap</a> •
+        <a href="https://github.com/diptodesign/Zap/issues" target="_blank">Report issues</a>
+      </div>
+
+      <p style="margin-top:10px;">🧑‍💻 Made by <strong>Dipto Das</strong> • Dipto Design Studio • License: MIT</p>
+    </div>
+  </div>
+
+  <!-- Optional: your dashboard JS for consistent behavior -->
+  <script src="dashboard.js"></script>
+</body>
+</html>
