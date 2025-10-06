@@ -559,13 +559,19 @@
     </div>
 
   </div>
-</section>
+             <div class="faq-item">
+      <div class="faq-question"><i class="fas fa-database"></i> How can I clear or export blocked videos?</div>
+      <p><strong>Solution:</strong> Open the <strong>Blocked Videos</strong> tab → click <em>Export</em> to download a JSON backup, or use <em>Clear All</em> to reset storage.</p>
+    </div> 
+ <div class="faq-item">
+      <div class="faq-question"><i class="fas fa-language"></i> Can I block specific languages?</div>
+      <p><strong>Solution:</strong> Yes — use the <strong>Language Filter</strong> feature in the dashboard to select which languages to hide automatically.</p>
+    </div> 
+<div class="faq-item">
+      <div class="faq-question"><i class="fas fa-key"></i> Keywords not blocking videos?</div>
+      <p><strong>Solution:</strong> Ensure keywords are saved properly. Zap matches video titles using a case-insensitive check. Try shorter or exact words and then refresh YouTube to apply updates.</p>
+    </div>
 
-
-        <!-- FAQ Section -->
-        <section id="faq" class="section">
-            <h2><i class="fas fa-question-circle"></i> Frequently Asked Questions</h2>
-            
             <div class="faq-item">
                 <div class="faq-question"><i class="fas fa-question"></i> Is Zap free to use?</div>
                 <p><strong>Answer:</strong> Yes! Zap is completely free and open source.</p>
@@ -578,7 +584,7 @@
             
             <div class="faq-item">
                 <div class="faq-question"><i class="fas fa-question"></i> How many videos can I block?</div>
-                <p><strong>Answer:</strong> Effectively unlimited! The extension can handle thousands of blocked videos.</p>
+                <p><strong>Answer:</strong> Effectively unlimited! The extension can handle thousands of blocked videos (upto 5000+).</p>
             </div>
             
             <div class="faq-item">
